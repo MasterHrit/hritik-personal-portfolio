@@ -1,16 +1,10 @@
 # Hritik's Personal Portfolio
 
-A responsive personal portfolio built with **HTML, Bootstrap 5, custom CSS, and Flask**.
+A single-page personal portfolio built with **HTML, custom CSS and Flask** (no CSS framework). It follows the system light/dark setting and has a manual theme toggle.
 
-## Features
-- Responsive navigation
-- About section
-- Skills overview
-- Professional experience
-- Selected projects
-- Education
-- Contact links
-- Bootstrap Icons and Bootstrap CDN
+## Structure
+- `templates/index.html` + `static/css/style.css` — the Flask version
+- `docs/index.html` + `docs/style.css` — the static copy served by GitHub Pages. Keep it in sync with the Flask files; only the stylesheet link differs.
 
 ## Run locally
 

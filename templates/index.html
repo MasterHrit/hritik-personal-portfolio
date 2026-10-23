@@ -3,170 +3,224 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Personal portfolio of Hritik Kumar Agarwal — AI evaluation, machine learning, NLP, and AI systems.">
-  <title>Hritik Kumar Agarwal | AI Systems & ML</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <meta name="description" content="Hritik Kumar Agarwal — MTech in AI Systems at NUS. Machine learning, AI evaluation, NLP and multimodal retrieval.">
+  <meta name="color-scheme" content="light dark">
+  <title>Hritik Kumar Agarwal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script>
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
 </head>
-<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-smooth-scroll="true" tabindex="0">
-  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark fixed-top">
-    <div class="container">
-      <a class="navbar-brand fw-bold" href="#home">HK<span class="brand-dot">.</span></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navContent">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
-          <li class="nav-item ms-lg-2"><a class="btn btn-sm btn-outline-light rounded-pill px-3" href="#contact">Let's connect <i class="bi bi-arrow-up-right ms-1"></i></a></li>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="Hritik Kumar Agarwal, back to top">hka<span>.</span></a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-      </div>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      </button>
     </div>
-  </nav>
+  </header>
 
-  <main>
-    <section id="home" class="hero-section">
-      <div class="container position-relative">
-        <div class="row align-items-center min-vh-100 py-5">
-          <div class="col-lg-8">
-            <div class="eyebrow mb-4"><span class="status-dot"></span> AI SYSTEMS · MACHINE LEARNING · NLP</div>
-            <p class="text-secondary-custom mb-2">Hello, I'm</p>
-            <h1 class="display-2 fw-bold hero-title">Hritik Kumar<br><span class="gradient-text">Agarwal.</span></h1>
-            <p class="hero-lead mt-4 mb-4">I build, evaluate, and explore AI systems — with a focus on machine learning, language technologies, and reliable AI agents.</p>
-            <div class="d-flex flex-wrap gap-3">
-              <a class="btn btn-accent btn-lg rounded-pill px-4" href="#projects">Explore my work <i class="bi bi-arrow-down-right ms-2"></i></a>
-              <a class="btn btn-ghost btn-lg rounded-pill px-4" href="#contact">Get in touch</a>
-            </div>
-            <div class="hero-meta mt-5">
-              <span><i class="bi bi-mortarboard me-2"></i>M.Tech, AI Systems · NUS</span>
-              <span><i class="bi bi-geo-alt me-2"></i>Singapore</span>
-            </div>
-          </div>
-          <div class="col-lg-4 d-none d-lg-flex justify-content-center">
-            <div class="orbit-card">
-              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-              <div class="core-icon"><i class="bi bi-cpu"></i></div>
-              <span class="orbit-tag tag-one">AI</span><span class="orbit-tag tag-two">ML</span><span class="orbit-tag tag-three">NLP</span>
-              <div class="orbit-caption">Curiosity → Experiments → Systems</div>
-            </div>
-          </div>
-        </div>
-        <a class="scroll-down" href="#about" aria-label="Scroll to About section"><span class="scroll-label">Scroll to About</span><i class="bi bi-chevron-double-down"></i></a>
-      </div>
-    </section>
+  <main id="main">
+    <!-- Hero -->
+    <section id="top" class="hero wrap">
+      <p class="meta-line"><span class="dot" aria-hidden="true"></span>Singapore · Open to AI / ML engineering roles</p>
+      <h1>Hritik Kumar Agarwal</h1>
+      <p class="lede">I build machine-learning systems, and the evaluations that show <em>where they break</em>.</p>
 
-    <section id="about" class="section-space">
-      <div class="container">
-        <div class="section-kicker">01 / ABOUT</div>
-        <div class="row g-5 mt-1">
-          <div class="col-lg-5"><h2 class="section-title">Connecting enterprise systems with <span class="gradient-text">intelligent technology.</span></h2></div>
-          <div class="col-lg-7">
-            <p class="body-copy">I'm a I'm pursuing a Master's in Artificial Intelligence Systems at the National University of Singapore, building on professional experience in AI evaluation and enterprise SAP systems.</p>
-            <p class="body-copy">My experience spans AI-agent evaluation, Python-based evaluation pipelines, Docker-based agentic workloads, and supervised fine-tuning dataset creation. I also work on machine learning pipelines and have hands-on exposure to Transformers and retrieval-augmented generation (RAG).</p>
-            <p class="body-copy">I'm interested in AI/ML engineering opportunities where I can apply practical model development, evaluation, and systems experience to real-world problems.</p>
-            <div class="about-pills mt-4"><span>Problem solving</span><span>Experimentation</span><span>Continuous learning</span><span>AI engineering</span></div>
-          </div>
+      <div class="hero-grid">
+        <dl class="spec">
+          <div><dt>Now</dt><dd>MTech, Artificial Intelligence Systems — National University of Singapore</dd></div>
+          <div><dt>Recently</dt><dd>LLM Trainer &amp; Pod Lead — Turing, evaluating terminal and OS-level AI agents</dd></div>
+          <div><dt>Before</dt><dd>4 years running enterprise SAP &amp; Linux systems at Accenture and Aequor</dd></div>
+          <div><dt>Focus</dt><dd>AI evaluation · NLP · multimodal retrieval · deep learning</dd></div>
+        </dl>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">See the work</a>
+          <a class="btn" href="mailto:agarwal.hritik225@gmail.com">Email me</a>
         </div>
       </div>
     </section>
 
-    <section id="skills" class="section-space section-alt">
-      <div class="container">
-        <div class="section-kicker">02 / TOOLKIT</div>
-        <h2 class="section-title mt-2">Skills I work with<span class="gradient-text">.</span></h2>
-        <p class="section-subtitle">A growing toolkit across AI development, evaluation, and enterprise systems.</p>
-        <div class="row g-3 mt-4">
-          <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-code-slash"></i></div><h3>Programming & Data</h3><p>Python, SQL, data processing, scripting, evaluation workflows</p></div></div>
-          <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-diagram-3"></i></div><h3>Machine Learning</h3><p>Model training, evaluation, hyperparameter tuning, scikit-learn</p></div></div>
-          <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-chat-square-text"></i></div><h3>Generative AI & NLP</h3><p>Transformers, RAG, embeddings, LLM workflows, dataset curation</p></div></div>
-          <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-clipboard2-data"></i></div><h3>AI Evaluation</h3><p>Benchmark tasks, failure-mode analysis, SFT data, agent evaluation</p></div></div>
-          <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-boxes"></i></div><h3>Tools & Deployment</h3><p>PyTorch, Hugging Face, Docker, Flask, Linux</p></div></div>
-          <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-server"></i></div><h3>Enterprise Systems</h3><p>SAP Basis, SAP ECC, SAP HANA, MySQL</p></div></div>
-        </div>
+    <!-- About -->
+    <section id="about" class="section wrap">
+      <header class="section-head"><span class="num">01</span><h2>About</h2></header>
+      <div class="section-body prose">
+        <p class="big">I came to AI from the operations side — four years keeping production enterprise systems reliable — and that habit of asking <em>“how does this fail?”</em> shapes how I work on models.</p>
+        <p>At Turing I curated benchmark tasks for terminal and OS-level agents, wrote Python evaluators to grade them, ran agents in Docker, and turned the failures we confirmed into supervised fine-tuning data. I'm now doing a Master's in AI Systems at NUS, going deeper on deep learning, language processing and building complete AI systems.</p>
+        <p>I'm looking for AI/ML engineering work where careful evaluation and solid engineering matter as much as the model.</p>
       </div>
     </section>
 
-    <section id="experience" class="section-space">
-      <div class="container">
-        <div class="section-kicker">03 / EXPERIENCE</div>
-        <h2 class="section-title mt-2">Where I've contributed<span class="gradient-text">.</span></h2>
-        <div class="timeline mt-5">
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-top"><div><h3>LLM Trainer</h3><p class="company-name">Turing Enterprises Inc. · Sep 2025 – Feb 2026</p></div><span class="timeline-label">AI & Evaluation</span></div>
+    <!-- Experience -->
+    <section id="experience" class="section wrap">
+      <header class="section-head"><span class="num">02</span><h2>Experience</h2></header>
+      <ol class="section-body roles">
+        <li class="role">
+          <p class="when">Sep 2025 – Feb 2026</p>
+          <div>
+            <h3>LLM Trainer / Pod Lead <span class="tag">Contract</span></h3>
+            <p class="org">Turing Enterprises Inc.</p>
             <ul>
-              <li>Curated evaluation datasets for terminal-based and OS-level AI agents using Terminal-Bench and OSBench.</li>
-              <li>Built Python-based evaluators for file operations, data-processing workflows, automation tasks, and environment verification.</li>
-              <li>Developed Docker-based agentic runs involving multi-step planning and UI state tracking, and converted validated failures into SFT datasets.</li>
-              <li>Led technical reviews and quality reporting as Pod Lead.</li>
+              <li>Curated evaluation datasets for terminal-based and OS-level AI agents using Terminal-Bench and OSBench, surfacing model failure modes through structured testing.</li>
+              <li>Built Python evaluators for file operations, data-processing workflows, automation tasks and environment verification.</li>
+              <li>Ran Docker-based agentic workloads and authored OS-level tasks requiring multi-step planning and UI state tracking.</li>
+              <li>Converted validated failures into SFT datasets; led technical reviews and quality reporting as Pod Lead.</li>
             </ul>
           </div>
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-top"><div><h3>SAP Basis Consultant & Application Development Analyst</h3><p class="company-name">Aequor Information Technologies · Jan 2025 – Sep 2025<br>Accenture India · May 2021 – Aug 2024</p></div><span class="timeline-label">Enterprise IT</span></div>
-            <p class="timeline-description">Supported SAP systems in R&D environments, performed system monitoring and root-cause analysis, and worked with Linux-based enterprise environments. At Accenture, administered SAP ECC and SAP HANA systems, supported upgrades and performance tuning, and carried out disaster recovery testing.</p>
+        </li>
+        <li class="role">
+          <p class="when">Jan 2025 – Sep 2025</p>
+          <div>
+            <h3>SAP Basis Consultant <span class="tag">Contract</span></h3>
+            <p class="org">Aequor Information Technologies</p>
+            <ul>
+              <li>Maintained enterprise SAP systems in R&amp;D environments with a focus on reliability and operational correctness.</li>
+              <li>Monitored systems, troubleshot issues and ran root-cause analysis on Linux-based enterprise environments.</li>
+            </ul>
           </div>
-        </div>
-        <!-- <p class="small-note mt-3">Please verify company names, titles, dates, and responsibilities against your CV before publishing.</p> -->
-      </div>
-    </section>
-
-    <section id="projects" class="section-space section-alt">
-      <div class="container">
-        <div class="section-kicker">04 / SELECTED WORK</div>
-        <h2 class="section-title mt-2">Projects & explorations<span class="gradient-text">.</span></h2>
-        <p class="section-subtitle">A selection of areas I've worked on or am developing further.</p>
-        <div class="row g-4 mt-3">
-          <div class="col-lg-6"><article class="project-card h-100"><div class="project-number">PROJECT 01</div><div class="project-symbol"><i class="bi bi-graph-up-arrow"></i></div><h3>Student Performance Prediction</h3><p>Built an end-to-end machine learning pipeline for math-score prediction, including data transformation, model training, hyperparameter tuning, and evaluation. Developed a Flask inference app, containerized it with Docker, and deployed it on Render.</p><div class="project-tags"><span>Python</span><span>Scikit-learn</span><span>Flask</span><span>Docker</span></div></article></div>
-          <div class="col-lg-6"><article class="project-card h-100"><div class="project-number">PROJECT 02</div><div class="project-symbol"><i class="bi bi-search"></i></div><h3>NLP / RAG Workshop</h3><p>Developed a retrieval-augmented generation pipeline covering document processing, vector embeddings, and LLM integration, using context-aware question answering and automated evaluation metrics.</p><div class="project-tags"><span>Transformers</span><span>LangChain</span><span>Pinecone</span><span>Hugging Face</span></div></article></div>
-          <div class="col-lg-6"><article class="project-card h-100"><div class="project-number">PROJECT 03</div><div class="project-symbol"><i class="bi bi-database-gear"></i></div><h3>Python ETL Pipeline</h3><p>Designed an automated ETL workflow to extract financial data from web sources, transform and rank entities by market capitalization, and store processed outputs for analysis.</p><div class="project-tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>ETL</span></div></article></div>
-          <div class="col-lg-6"><article class="project-card h-100"><div class="project-number">AI EXPERIENCE</div><div class="project-symbol"><i class="bi bi-robot"></i></div><h3>AI Agent Evaluation</h3><p>Curated terminal and OS-level agent evaluation datasets, developed Python-based task evaluators, ran Docker-based workloads, and converted validated model failures into supervised fine-tuning datasets.</p><div class="project-tags"><span>Terminal-Bench</span><span>OSBench</span><span>Docker</span><span>SFT</span></div></article></div>
-        </div>
-        <!-- <p class="small-note mt-4">For projects that are still in progress or conceptual, keep that status clear when adding GitHub links or detailed results.</p> -->
-      </div>
-    </section>
-
-    <section id="education" class="section-space">
-      <div class="container">
-        <div class="section-kicker">05 / EDUCATION</div>
-        <h2 class="section-title mt-2">Learning by design<span class="gradient-text">.</span></h2>
-        <div class="row g-4 mt-3">
-          <div class="col-lg-6"><div class="education-card"><div class="education-icon"><i class="bi bi-mortarboard"></i></div><div><span class="education-date">2026 — 2027</span><h3>Master of Technology in Artificial Intelligence Systems</h3><p>National University of Singapore (NUS) · Singapore</p><span class="education-status">Currently pursuing</span></div></div></div>
-          <div class="col-lg-6"><div class="education-card"><div class="education-icon"><i class="bi bi-book"></i></div><div><span class="education-date">2017 — 2021</span><h3>Bachelor of Technology in Computer Science & Engineering</h3><p>KIIT University · CGPA: 9.29/10</p><span class="education-status">Completed</span></div></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="contact-section section-space">
-      <div class="container">
-        <div class="contact-panel">
-          <div class="section-kicker">06 / CONTACT</div>
-          <h2 class="section-title mt-3">Let's build something<br><span class="gradient-text">meaningful.</span></h2>
-          <p class="contact-copy">Interested in AI systems, machine learning, NLP, or evaluation? I'd be happy to connect.</p>
-          <div class="d-flex flex-wrap gap-3 mt-4">
-            <!-- Replace the placeholder links and email with your real contact details. -->
-            <a class="btn btn-accent btn-lg rounded-pill px-4" href="mailto:agarwal.hritik225@gmail.com"><i class="bi bi-envelope me-2"></i>Email me</a>
-            <a class="btn btn-ghost btn-lg rounded-pill px-4" href="https://www.linkedin.com/in/hritik-kumar-agarwal-0b607b220" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin me-2"></i>LinkedIn</a>
-            <a class="btn btn-ghost btn-lg rounded-pill px-4" href="https://github.com/MasterHrit" target="_blank" rel="noopener noreferrer"><i class="bi bi-github me-2"></i>GitHub</a>
+        </li>
+        <li class="role">
+          <p class="when">May 2021 – Aug 2024</p>
+          <div>
+            <h3>Application Development Analyst</h3>
+            <p class="org">Accenture India</p>
+            <ul>
+              <li>Administered SAP ECC and SAP HANA in high-availability environments: upgrades, performance tuning and disaster-recovery testing.</li>
+              <li>Resolved production incidents with cross-functional teams to improve system reliability.</li>
+            </ul>
           </div>
-          <!-- <p class="small-note mt-4 mb-0">Replace the LinkedIn and GitHub links with your profile URLs before publishing.</p> -->
-        </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section wrap">
+      <header class="section-head"><span class="num">03</span><h2>Projects</h2></header>
+      <div class="section-body">
+        <article class="project">
+          <div class="project-text">
+            <p class="kicker">Multimodal retrieval · Recommendation</p>
+            <h3>Intelligent Travel Style &amp; Shopping Assistant</h3>
+            <p>A five-module recommendation pipeline combining knowledge-based reasoning, multimodal retrieval, outfit compatibility and constraint validation. FashionCLIP text/image embeddings rank Unsplash results by cosine similarity after deduplication, with LangChain tools handling the hand-offs between modules.</p>
+            <ul class="stack"><li>Python</li><li>PyTorch</li><li>FashionCLIP</li><li>LangChain</li><li>Unsplash API</li></ul>
+          </div>
+          <dl class="stats">
+            <div><dt>Precision@5</dt><dd>+50%</dd></div>
+            <div><dt>NDCG@10</dt><dd>+17.6%</dd></div>
+            <div><dt>Pipeline</dt><dd>5 modules</dd></div>
+          </dl>
+        </article>
+
+        <article class="project">
+          <div class="project-text">
+            <p class="kicker">Speech · Feature engineering</p>
+            <h3>Hybrid Audio-Visual Emotion Recognition</h3>
+            <p>A 48-dimensional handcrafted speech representation from time-domain, FFT-spectral and wavelet (DWT) features, tested across 30 preprocessing configurations. Each of 9 classifiers was paired with its best configuration, then tuned under speaker-independent cross-validation. Fusing in 128-D deep audio embeddings tested whether 48-D, 128-D or 176-D features work best on RAVDESS.</p>
+            <ul class="stack"><li>Python</li><li>scikit-learn</li><li>Librosa</li><li>PyWavelets</li><li>NumPy</li><li>Pandas</li></ul>
+          </div>
+          <dl class="stats">
+            <div><dt>Experiments</dt><dd>270</dd></div>
+            <div><dt>Classifiers</dt><dd>9</dd></div>
+            <div><dt>Fused features</dt><dd>176-D</dd></div>
+          </dl>
+        </article>
+
+        <article class="project">
+          <div class="project-text">
+            <p class="kicker">End-to-end ML · Deployment</p>
+            <h3>Student Performance Prediction</h3>
+            <p>An end-to-end pipeline for predicting student scores — preprocessing, training, hyperparameter tuning and evaluation — served through a Flask inference app, containerised with Docker and deployed on Render.</p>
+            <ul class="stack"><li>Python</li><li>scikit-learn</li><li>Flask</li><li>Docker</li></ul>
+          </div>
+          <dl class="stats">
+            <div><dt>Status</dt><dd>Deployed</dd></div>
+          </dl>
+        </article>
+
+        <h3 class="minor-head">Also built</h3>
+        <ul class="minor">
+          <li><strong>NLP / RAG workshop</strong> — retrieval-augmented QA with document processing, vector embeddings and automated evaluation metrics. <span class="muted">Transformers · LangChain · Pinecone · Hugging Face</span></li>
+          <li><strong>Python ETL pipeline</strong> — extracts financial data from the web, ranks entities by market capitalisation and stores the results for analysis. <span class="muted">Python · Pandas · NumPy</span></li>
+        </ul>
       </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section wrap">
+      <header class="section-head"><span class="num">04</span><h2>Skills</h2></header>
+      <dl class="section-body skills">
+        <div><dt>AI evaluation</dt><dd>Dataset curation, evaluation pipelines, failure-mode analysis, SFT dataset creation, agent benchmarks (Terminal-Bench, OSBench)</dd></div>
+        <div><dt>Machine learning</dt><dd>Model training &amp; evaluation, hyperparameter tuning, feature engineering, EDA, scikit-learn</dd></div>
+        <div><dt>Deep learning &amp; NLP</dt><dd>PyTorch, neural networks, Transformers, RAG, embeddings, LangChain, Hugging Face</dd></div>
+        <div><dt>Engineering</dt><dd>Python, SQL, Docker, Flask, automation scripting</dd></div>
+        <div><dt>Systems</dt><dd>Enterprise Linux, Ubuntu, monitoring &amp; troubleshooting, SAP ECC, SAP HANA, MySQL</dd></div>
+      </dl>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section wrap">
+      <header class="section-head"><span class="num">05</span><h2>Education</h2></header>
+      <div class="section-body">
+        <ol class="roles">
+          <li class="role">
+            <p class="when">Aug 2026 – present</p>
+            <div><h3>Master of Technology, Artificial Intelligence Systems</h3><p class="org">National University of Singapore</p></div>
+          </li>
+          <li class="role">
+            <p class="when">Jul 2017 – May 2021</p>
+            <div><h3>B.Tech, Computer Science &amp; Engineering</h3><p class="org">KIIT University · CGPA 9.29 / 10</p></div>
+          </li>
+        </ol>
+        <h3 class="minor-head">Certifications</h3>
+        <ul class="certs">
+          <li>Machine Learning <span>ICT Academy, IIT Kanpur</span></li>
+          <li>Python for Data Science <span>ICT Academy, IIT Kanpur</span></li>
+          <li>Data Analytics <span>Trainity</span></li>
+          <li>Cloud Administration <span>RCPL</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact wrap">
+      <p class="meta-line">06 — Contact</p>
+      <h2>Working on something that needs<br>careful evaluation? <em>Let's talk.</em></h2>
+      <ul class="contact-links">
+        <li><a href="mailto:agarwal.hritik225@gmail.com"><span>Email</span>agarwal.hritik225@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/hritik-kumar-agarwal-0b607b220" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span>hritik-kumar-agarwal</a></li>
+        <li><a href="https://github.com/MasterHrit" target="_blank" rel="noopener noreferrer"><span>GitHub</span>MasterHrit</a></li>
+      </ul>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
-      <span>© <span id="year"></span> Hritik Kumar Agarwal</span>
-      <!-- <span>Designed with curiosity and built with Flask + Bootstrap.</span> -->
-    </div>
+  <footer class="footer wrap">
+    <span>© <span id="year"></span> Hritik Kumar Agarwal</span>
+    <a href="#top">Back to top ↑</a>
   </footer>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.querySelector('.theme-toggle').addEventListener('click', function () {
+      var root = document.documentElement;
+      var dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+      root.dataset.theme = dark ? 'light' : 'dark';
+      try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+    });
+  </script>
 </body>
 </html>
