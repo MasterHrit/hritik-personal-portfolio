@@ -38,7 +38,7 @@
   <main id="main">
     <!-- Hero -->
     <section id="top" class="hero wrap">
-      <p class="meta-line"><span class="dot" aria-hidden="true"></span>Singapore · Open to AI / ML engineering roles</p>
+      <p class="meta-line"><span class="dot" aria-hidden="true"></span>Singapore · Open to AI / ML internships &amp; contract roles</p>
       <h1>Hritik Kumar Agarwal</h1>
       <p class="lede">I build machine-learning systems, and the evaluations that show <em>where they break</em>.</p>
 
@@ -62,7 +62,7 @@
       <div class="section-body prose">
         <p class="big">I came to AI from the operations side — four years keeping production enterprise systems reliable — and that habit of asking <em>“how does this fail?”</em> shapes how I work on models.</p>
         <p>At Turing I curated benchmark tasks for terminal and OS-level agents, wrote Python evaluators to grade them, ran agents in Docker, and turned the failures we confirmed into supervised fine-tuning data. I'm now doing a Master's in AI Systems at NUS, going deeper on deep learning, language processing and building complete AI systems.</p>
-        <p>I'm looking for AI/ML engineering work where careful evaluation and solid engineering matter as much as the model.</p>
+        <p>I'm looking for AI/ML engineering work where careful evaluation and solid engineering matter as much as the model. I'm available now for short contract or part-time roles, and for a full-time internship from March to August 2027.</p>
       </div>
     </section>
 
@@ -115,9 +115,15 @@
         <article class="project">
           <div class="project-text">
             <p class="kicker">Multimodal retrieval · Recommendation</p>
-            <h3>Intelligent Travel Style &amp; Shopping Assistant</h3>
+            <h3>WearTo: Intelligent Travel Style &amp; Shopping Assistant</h3>
             <p>A five-module recommendation pipeline combining knowledge-based reasoning, multimodal retrieval, outfit compatibility and constraint validation. FashionCLIP text/image embeddings rank Unsplash results by cosine similarity after deduplication, with LangChain tools handling the hand-offs between modules.</p>
+            <p class="role-note"><strong>Team of 5 · My part:</strong> Unsplash inspiration, FashionCLIP image retrieval and ranking, module hand-off, and offline evaluation.</p>
             <ul class="stack"><li>Python</li><li>PyTorch</li><li>FashionCLIP</li><li>LangChain</li><li>Unsplash API</li></ul>
+            <ul class="project-links">
+              <li><a href="https://github.com/MasterHrit/WearTo" target="_blank" rel="noopener noreferrer">Code ↗</a></li>
+              <li><a href="https://www.youtube.com/watch?v=A9T1dum7yM0" target="_blank" rel="noopener noreferrer">Demo video ↗</a></li>
+              <li><a href="https://youtu.be/WjWHpptENcc" target="_blank" rel="noopener noreferrer">System design video ↗</a></li>
+            </ul>
           </div>
           <dl class="stats">
             <div><dt>Precision@5</dt><dd>+50%</dd></div>
@@ -130,13 +136,18 @@
           <div class="project-text">
             <p class="kicker">Speech · Feature engineering</p>
             <h3>Hybrid Audio-Visual Emotion Recognition</h3>
-            <p>A 48-dimensional handcrafted speech representation from time-domain, FFT-spectral and wavelet (DWT) features, tested across 30 preprocessing configurations. Each of 9 classifiers was paired with its best configuration, then tuned under speaker-independent cross-validation. Fusing in 128-D deep audio embeddings tested whether 48-D, 128-D or 176-D features work best on RAVDESS.</p>
+            <p>A team system that recognises emotion from both speech and facial expressions on RAVDESS. I built the handcrafted audio branch: a 48-dimensional speech representation from time-domain, FFT-spectral and wavelet (DWT) features, tested across 30 preprocessing configurations. Each of 9 classifiers was paired with its best configuration, then tuned under speaker-independent cross-validation. I also compared my 48-D features with 128-D deep audio embeddings and the combined 176-D set.</p>
+            <p class="role-note"><strong>Team project · My part:</strong> handcrafted audio features, classifier comparison and the audio hand-over to the fusion model.</p>
             <ul class="stack"><li>Python</li><li>scikit-learn</li><li>Librosa</li><li>PyWavelets</li><li>NumPy</li><li>Pandas</li></ul>
+            <ul class="project-links">
+              <li><a href="https://github.com/MasterHrit/PRS-Audio-Handcrafted" target="_blank" rel="noopener noreferrer">My audio code ↗</a></li>
+              <li><a href="https://github.com/MasterHrit/prs-group13-multimodal-emotion-recognition" target="_blank" rel="noopener noreferrer">Team repo ↗</a></li>
+            </ul>
           </div>
           <dl class="stats">
             <div><dt>Experiments</dt><dd>270</dd></div>
             <div><dt>Classifiers</dt><dd>9</dd></div>
-            <div><dt>Fused features</dt><dd>176-D</dd></div>
+            <div><dt>Team test Macro-F1</dt><dd>0.83</dd></div>
           </dl>
         </article>
 
@@ -146,6 +157,9 @@
             <h3>Student Performance Prediction</h3>
             <p>An end-to-end pipeline for predicting student scores — preprocessing, training, hyperparameter tuning and evaluation — served through a Flask inference app, containerised with Docker and deployed on Render.</p>
             <ul class="stack"><li>Python</li><li>scikit-learn</li><li>Flask</li><li>Docker</li></ul>
+            <ul class="project-links">
+              <li><a href="https://github.com/MasterHrit/Student-Performance-Prediction" target="_blank" rel="noopener noreferrer">Code ↗</a></li>
+            </ul>
           </div>
           <dl class="stats">
             <div><dt>Status</dt><dd>Deployed</dd></div>
@@ -155,7 +169,7 @@
         <h3 class="minor-head">Also built</h3>
         <ul class="minor">
           <li><strong>NLP / RAG workshop</strong> — retrieval-augmented QA with document processing, vector embeddings and automated evaluation metrics. <span class="muted">Transformers · LangChain · Pinecone · Hugging Face</span></li>
-          <li><strong>Python ETL pipeline</strong> — extracts financial data from the web, ranks entities by market capitalisation and stores the results for analysis. <span class="muted">Python · Pandas · NumPy</span></li>
+          <li><strong><a href="https://github.com/MasterHrit/Banks-Marketcap-ETL-Pipeline" target="_blank" rel="noopener noreferrer">Python ETL pipeline ↗</a></strong> — extracts financial data from the web, ranks entities by market capitalisation and stores the results for analysis. <span class="muted">Python · Pandas · NumPy</span></li>
         </ul>
       </div>
     </section>
